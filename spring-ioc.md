@@ -14,3 +14,4 @@ spring不排斥各种优秀的开源框架，其内部提供了对各种优秀�
 ### 降低JavaEE API的使用难度
 Spring对JavaEE开发中非常难用的一些API（JDBC，JavaMail，远程调用等），都提供了封装，使这些API的使用难度大大降低
 ![](https://scottxiong.org/files/scott/imgs/Screen%20Shot%202018-10-02%20at%2019.15.45.png)
+![](http://image.baidu.com/search/detail?ct=503316480&z=undefined&tn=baiduimagedetail&ipn=d&word=美女&step_word=&ie=utf-8&in=&cl=2&lm=-1&st=undefined&cs=3465466488,234461319&os=3625587235,3170738136&simid=1962810051,842026128&pn=2&rn=1&di=4293937030&ln=3722&fr=&fmq=1538479052811_R&fm=&ic=undefined&s=undefined&se=&sme=&tab=0&width=undefined&height=undefined&face=undefined&is=0,0&istype=0&ist=&jit=&bdtype=13&spn=0&pi=0&gsm=0&hs=2&objurl=http%3A%2F%2Fscimg.jb51.net%2Fallimg%2F160718%2F103-160GQ03AK96.jpg&rpstart=0&rpnum=0&adpicid=0)
