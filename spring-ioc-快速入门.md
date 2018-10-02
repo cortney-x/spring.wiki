@@ -1,0 +1,5 @@
+- 下载spring开发包
+- 复制spring开发jar包到工程
+- 理解ioc控制反转和DI依赖注入
+- 编写spring核心配置文件
+- 在程序中读取spring配置文件，通过spring框架获得Bean，完成相应的操作
